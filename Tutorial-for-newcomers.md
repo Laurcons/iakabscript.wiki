@@ -1,6 +1,6 @@
 Thanks for your interest in IakabScript! This tutorial aims to give you the knowledge you need to begin empowering your applications with the heart, soul and energy of Edward.
 
-**Note:** This tutorial is intended to work with the latest version of the specification, found in the `issi` branch. The official interpreter is not yet ready to execute IS code up to the spec, so there's no way to run the code mentioned here yet. Stay tuned!
+**Note:** This tutorial is intended to work with the version of the specification found in the `issi` branch, specifically [this version (01.08.22-2)](https://github.com/Laurcons/iakabscript/blob/4e07ecea06a6996cb373314233dfa30154525ff8/SPEC.md). The official interpreter is not yet ready to execute IS code up to the spec, so there's no way to run the code mentioned here yet. Stay tuned!
 
 ## What is IakabScript?
 IakabScript (IS) is an interpreted, dynamic, imperative programming language designed to mimic with utmost accuracy the way that our beloved Edward Iakab speaks, and makes use of words. If you aren't having fun while you code in IakabScript, you're doing it wrong.
